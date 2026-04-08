@@ -1,4 +1,3 @@
 repository "Corpo Slayer/Corpo Slayer@20066637884590@cloud"
   path "/"
-    br "/main"
-    co "/main"
+    smartbranch "/main"
